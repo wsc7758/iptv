@@ -4854,3 +4854,10 @@ url*http://114.228.118.207:7788/790187291
 url*http://42.94.209.175:7788/630287636
 url*http://gslbserv.itv.cmvideo.cn:80/1000000002000027730/1.m3u8?channel-id=ystenlive&Contentid=1000000002000027730&livemode=1&stbId=toShengfen&/PLTV/&mode=0&yw=&
 url*http://14.204.32.194:6410/00000003/2/H_JLWS?virtualDomain=00000003.live_hls.zte.com
+
+# 自动测速检测失效链接 url|auto_bad
+url*http://114.228.118.207:7788/947472502
+url*https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c478f901f38560ca4d4e6.m3u8
+url*http://114.228.118.207:7788/947472496
+url*http://114.228.118.207:7788/673168121
+url*http://42.94.209.175:7788/608807420
