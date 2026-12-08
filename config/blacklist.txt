@@ -4861,3 +4861,9 @@ url*https://hlscdn.liangtv.cn/live/de0f97348eb84f62aa6b7d8cf0430770/dd505d87880c
 url*http://114.228.118.207:7788/947472496
 url*http://114.228.118.207:7788/673168121
 url*http://42.94.209.175:7788/608807420
+
+# 自动测速检测失效链接 url|auto_bad
+url*http://114.228.118.207:7788/641886773
+url*https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+url*http://114.228.118.207:7788/673168185
+url*http://114.228.118.207:7788/624878271
