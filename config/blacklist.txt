@@ -4867,3 +4867,7 @@ url*http://114.228.118.207:7788/641886773
 url*https://live.264788.xyz/channel/xinjiangweishi?streamid=4f481f56ae39ce5d24203471de9df635&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
 url*http://114.228.118.207:7788/673168185
 url*http://114.228.118.207:7788/624878271
+
+# 自动测速检测失效链接 url|auto_bad
+url*https://live.264788.xyz/channel/ningxiaweishi?streamid=551474d02bee1c160e1692e22c45ddba&livekey=01WgOR41rriMmMkzNsd0UoaxJRwetZdxIvtVk
+url*http://116.52.173.117:1234/738910838
