@@ -4878,3 +4878,10 @@ url*http://58.57.40.22:9901/tsfile/live/1043_1.m3u8
 url*http://116.52.173.148:1234/947472500
 url*http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 url*http://116.52.173.148:1234/952383261
+
+# 自动测速检测失效链接 url|auto_bad
+url*http://[2409:8087:1e03:21::2]:6060/cms001/ch00000090990000001184/index.m3u8
+url*http://[2409:8087:1a01:df::4077]/ottrrs.hl.chinamobile.com/PLTV/88888888/224/3221226474/index.m3u8
+url*http://[2409:8087:3869:8021:1001::e5]:6610/PLTV/88888888/224/3221225728/2/index.m3u8
+url*http://[2409:8087:3428:20:500::100f]:6610/PLTV/88888888/224/3221227201/index.m3u8?servicetype=1&IASHttpSessionId=RR423820220409134714119178
+url*http://[2409:8087:3869:8021:1001::e5]:6610/PLTV/88888888/224/3221225483/2/index.m3u8
