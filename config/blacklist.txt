@@ -4888,3 +4888,9 @@ url*http://[2409:8087:3869:8021:1001::e5]:6610/PLTV/88888888/224/3221225483/2/in
 
 # 自动测速检测失效链接 url|auto_bad
 url*http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_CCTV-13-HQ/G_CCTV-13-HQ.m3u8
+
+# 自动测速检测失效链接 url|auto_bad
+url*http://120.238.94.82:9901/tsfile/live/1065_1.m3u8
+url*http://gslbserv.itv.cmvideo.cn:80/1000000002000023773/1.m3u8?channel-id=ystenlive&Contentid=1000000002000023773&livemode=1&stbId=toShengfen&/PLTV/&mode=0&yw=&
+url*http://120.238.94.82:9901/tsfile/live/1030_1.m3u8
+url*http://go.bkpcp.top/mg/hinws
